@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ZINA DESIGNE — création graphique, identité visuelle, flyers et étiquettes.">
+<title>ZINA DESIGNE | Création graphique</title>
+<style>
+:root{--mauve:#9b7890;--mauve2:#6f5267;--gold:#c6a45b;--ink:#343039;--soft:#f7f3f6;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+header{background:rgba(255,255,255,.96);position:sticky;top:0;z-index:5;border-bottom:1px solid #eee}
+.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:Georgia,serif;letter-spacing:3px;color:var(--mauve2);font-size:22px;font-weight:bold}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:14px}nav a:hover{color:var(--mauve)}
+.hero{background:linear-gradient(125deg,#f5edf3,#fff 58%,#f4efe8);padding:100px 22px 90px;text-align:center}
+.kicker{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px}
+h1{font-family:Georgia,serif;font-size:clamp(42px,7vw,76px);line-height:1.1;margin:18px 0;color:var(--mauve2);letter-spacing:3px}
+.hero p{max-width:620px;margin:0 auto 28px;color:#655d65;font-size:18px}
+.btn{display:inline-block;padding:13px 25px;background:var(--mauve2);color:white;text-decoration:none;border-radius:3px;letter-spacing:.5px}
+.btn:hover{background:var(--gold)}
+section{max-width:1120px;margin:auto;padding:76px 22px}
+.section-head{text-align:center;margin-bottom:38px}
+.section-head h2{font-family:Georgia,serif;font-size:36px;color:var(--mauve2);margin:0 0 8px}
+.section-head p{color:#777;margin:0}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.service{background:var(--soft);padding:26px 18px;text-align:center;border-bottom:2px solid var(--gold)}
+.service h3{font-family:Georgia,serif;color:var(--mauve2);margin:10px 0 5px}
+.service p{font-size:14px;color:#716a71;margin:0}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.work{background:#faf8fa;border:1px solid #eee;padding:12px}
+.work img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#eee}
+.work h3{font-family:Georgia,serif;color:var(--mauve2);margin:12px 4px 2px}
+.work p{font-size:13px;color:#777;margin:0 4px 5px}
+.about{background:var(--soft);max-width:none}
+.about-inner{max-width:850px;margin:auto;text-align:center;padding:0 22px}
+.about h2{font-family:Georgia,serif;color:var(--mauve2);font-size:34px}
+.contact{text-align:center}
+.contact-list{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:25px}
+.contact-list a{border:1px solid #dfd4dc;padding:12px 18px;text-decoration:none;color:var(--mauve2);border-radius:3px}
+footer{background:#352d35;color:#eee;text-align:center;padding:25px 15px;font-size:13px}
+@media(max-width:760px){.nav{flex-direction:column}nav{justify-content:center;gap:12px}.hero{padding:70px 18px}.services{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr}section{padding:55px 18px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">ZINA DESIGNE</div>
+  <nav><a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="hero" id="accueil">
+  <div class="kicker">Créativité · Élégance · Design</div>
+  <h1>ZINA DESIGNE</h1>
+  <p>Donnez vie à vos idées avec des créations graphiques élégantes et personnalisées pour votre activité.</p>
+  <a class="btn" href="#realisations">Découvrir nos réalisations</a>
+</div>
+<section id="services">
+  <div class="section-head"><h2>Nos services</h2><p>Des créations pensées pour valoriser votre image.</p></div>
+  <div class="services">
+    <div class="service"><h3>Identité visuelle</h3><p>Logos et univers de marque.</p></div>
+    <div class="service"><h3>Flyers & affiches</h3><p>Supports publicitaires et promotionnels.</p></div>
+    <div class="service"><h3>Étiquettes</h3><p>Design d’étiquettes et packaging.</p></div>
+    <div class="service"><h3>Cartes de visite</h3><p>Supports professionnels personnalisés.</p></div>
+  </div>
+</section>
+<section id="realisations">
+  <div class="section-head"><h2>Nos réalisations</h2><p>Quelques exemples de créations graphiques.</p></div>
+  <div class="gallery">
+    <article class="work"><img src="images/artistou-1.jpg" alt="Flyer Décoration L’Artistou"><h3>Décoration L’Artistou</h3><p>Flyer publicitaire · Décoration intérieure</p></article>
+    <article class="work"><img src="images/dentiste-1.jpg" alt="Flyer Dr Soumaya Nazih"><h3>Dr Soumaya Nazih</h3><p>Flyer professionnel · Cabinet dentaire</p></article>
+  </div>
+</section>
+<div class="about" id="apropos"><div class="about-inner">
+  <h2>À propos de ZINA DESIGNE</h2>
+  <p>ZINA DESIGNE accompagne les professionnels et les marques dans la création de leurs supports visuels. Notre objectif : présenter vos idées avec style, clarté et personnalité.</p>
+</div></div>
+<section class="contact" id="contact">
+  <div class="section-head"><h2>Contactez-nous</h2><p>Un projet ? Parlons-en !</p></div>
+  <div class="contact-list">
+    <a href="https://wa.me/21624323804" target="_blank" rel="noopener">WhatsApp : 24 323 804</a>
+    <a href="mailto:Zinadesigne42@gmail.com">Zinadesigne42@gmail.com</a>
+    <a href="https://www.instagram.com/ziinadesigne/" target="_blank" rel="noopener">Instagram : @ziinadesigne</a>
+  </div>
+</section>
+</main>
+<footer>© ZINA DESIGNE — Créativité & élégance</footer>
+</body></html>
